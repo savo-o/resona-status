@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T02:27:36.895Z",
+  "generated_at": "2026-11-30T12:00:18.273Z",
   "services": [
     {
       "id": "soundcloud",
@@ -7,14 +7,9 @@
       "url": "https://api-v2.soundcloud.com/",
       "status": "operational",
       "http_status": 401,
-      "latency_ms": 266,
-      "checked_at": "2026-11-30T02:27:36.895Z",
+      "latency_ms": 286,
+      "checked_at": "2026-11-30T12:00:18.273Z",
       "history": [
-        {
-          "t": "2026-09-29T10:45:47.876Z",
-          "status": "operational",
-          "latency_ms": 254
-        },
         {
           "t": "2026-09-29T16:38:51.290Z",
           "status": "operational",
@@ -1449,6 +1444,11 @@
           "t": "2026-11-30T02:27:36.895Z",
           "status": "operational",
           "latency_ms": 266
+        },
+        {
+          "t": "2026-11-30T12:00:18.273Z",
+          "status": "operational",
+          "latency_ms": 286
         }
       ]
     },
@@ -1458,14 +1458,9 @@
       "url": "https://lrclib.net/api/search?track_name=test&artist_name=test",
       "status": "operational",
       "http_status": 200,
-      "latency_ms": 154,
-      "checked_at": "2026-11-30T02:27:36.895Z",
+      "latency_ms": 163,
+      "checked_at": "2026-11-30T12:00:18.273Z",
       "history": [
-        {
-          "t": "2026-09-29T10:45:47.876Z",
-          "status": "operational",
-          "latency_ms": 247
-        },
         {
           "t": "2026-09-29T16:38:51.290Z",
           "status": "operational",
@@ -2900,6 +2895,11 @@
           "t": "2026-11-30T02:27:36.895Z",
           "status": "operational",
           "latency_ms": 154
+        },
+        {
+          "t": "2026-11-30T12:00:18.273Z",
+          "status": "operational",
+          "latency_ms": 163
         }
       ]
     },
@@ -2909,14 +2909,9 @@
       "url": "https://genius.com/api/search/multi?q=test",
       "status": "operational",
       "http_status": 403,
-      "latency_ms": 31,
-      "checked_at": "2026-11-30T02:27:36.895Z",
+      "latency_ms": 101,
+      "checked_at": "2026-11-30T12:00:18.273Z",
       "history": [
-        {
-          "t": "2026-09-29T10:45:47.876Z",
-          "status": "operational",
-          "latency_ms": 42
-        },
         {
           "t": "2026-09-29T16:38:51.290Z",
           "status": "operational",
@@ -4351,6 +4346,11 @@
           "t": "2026-11-30T02:27:36.895Z",
           "status": "operational",
           "latency_ms": 31
+        },
+        {
+          "t": "2026-11-30T12:00:18.273Z",
+          "status": "operational",
+          "latency_ms": 101
         }
       ]
     }
