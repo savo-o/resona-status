@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "template": {
     "file": "template.xml",
-    "appVersion": "2.0",
-    "strings": 865,
+    "appVersion": "2.1",
+    "strings": 965,
     "arrays": 4
   },
   "translations": [
