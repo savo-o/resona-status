@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T03:38:34.599Z",
+  "generated_at": "2027-01-02T10:47:09.346Z",
   "services": [
     {
       "id": "soundcloud",
@@ -7,14 +7,9 @@
       "url": "https://api-v2.soundcloud.com/",
       "status": "operational",
       "http_status": 401,
-      "latency_ms": 327,
-      "checked_at": "2027-01-02T03:38:34.599Z",
+      "latency_ms": 297,
+      "checked_at": "2027-01-02T10:47:09.346Z",
       "history": [
-        {
-          "t": "2026-10-18T16:58:14.554Z",
-          "status": "operational",
-          "latency_ms": 291
-        },
         {
           "t": "2026-10-18T19:13:12.991Z",
           "status": "operational",
@@ -1449,6 +1444,11 @@
           "t": "2027-01-02T03:38:34.599Z",
           "status": "operational",
           "latency_ms": 327
+        },
+        {
+          "t": "2027-01-02T10:47:09.346Z",
+          "status": "operational",
+          "latency_ms": 297
         }
       ]
     },
@@ -1458,14 +1458,9 @@
       "url": "https://lrclib.net/api/search?track_name=test&artist_name=test",
       "status": "operational",
       "http_status": 200,
-      "latency_ms": 248,
-      "checked_at": "2027-01-02T03:38:34.599Z",
+      "latency_ms": 277,
+      "checked_at": "2027-01-02T10:47:09.346Z",
       "history": [
-        {
-          "t": "2026-10-18T16:58:14.554Z",
-          "status": "down",
-          "latency_ms": 455
-        },
         {
           "t": "2026-10-18T19:13:12.991Z",
           "status": "operational",
@@ -2900,6 +2895,11 @@
           "t": "2027-01-02T03:38:34.599Z",
           "status": "operational",
           "latency_ms": 248
+        },
+        {
+          "t": "2027-01-02T10:47:09.346Z",
+          "status": "operational",
+          "latency_ms": 277
         }
       ]
     },
@@ -2909,14 +2909,9 @@
       "url": "https://genius.com/api/search/multi?q=test",
       "status": "operational",
       "http_status": 403,
-      "latency_ms": 28,
-      "checked_at": "2027-01-02T03:38:34.599Z",
+      "latency_ms": 103,
+      "checked_at": "2027-01-02T10:47:09.346Z",
       "history": [
-        {
-          "t": "2026-10-18T16:58:14.554Z",
-          "status": "operational",
-          "latency_ms": 71
-        },
         {
           "t": "2026-10-18T19:13:12.991Z",
           "status": "operational",
@@ -4351,6 +4346,11 @@
           "t": "2027-01-02T03:38:34.599Z",
           "status": "operational",
           "latency_ms": 28
+        },
+        {
+          "t": "2027-01-02T10:47:09.346Z",
+          "status": "operational",
+          "latency_ms": 103
         }
       ]
     }
